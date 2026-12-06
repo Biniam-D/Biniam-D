@@ -11,7 +11,7 @@ Data analyst and Medical Laboratory Scientist (ASCP) with an M.Sc. in Data Scien
 | Project | Description | Tools |
 |---|---|---|
 | [Minnesota Health Care Programs Payment Analysis](https://github.com/Biniam-D/mn-health-care-payments-sql) | Rerunnable SQL workflow that builds and validates an analytic file from five years of Minnesota DHS Medical Assistance and MinnesotaCare payment data, reconciled to DHS statewide totals. | SQL (PostgreSQL) |
-| [Sales Performance Analysis](https://github.com/Biniam-D/tableau-sales-performance) | Interactive Tableau dashboard and story analyzing revenue, cost, and profit across 7,983 orders, 45 states, and 47 product categories, with a state-level map and a metric selector. | Tableau (LOD expressions, table calculations, parameters, maps) |
+| [Sales Performance Analysis](https://github.com/Biniam-D/tableau-sales-performance) ([interactive dashboard](https://public.tableau.com/app/profile/biniam.d5738/viz/Sales_Tableau_3/RevenuebyRegionBiniamDegaga)) | Interactive Tableau dashboard and story analyzing revenue, cost, and profit across 7,983 orders, 45 states, and 47 product categories, with a state-level map and a metric selector. | Tableau (LOD expressions, table calculations, parameters, maps) |
 
 ---
 
